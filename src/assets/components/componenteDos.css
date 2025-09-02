@@ -1,0 +1,13 @@
+.componente-dos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 0.3;
+    background: #d89541;
+    padding: 20px;
+    width: 95%;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    margin: 0 auto;
+    margin-bottom: 10px;
+}
